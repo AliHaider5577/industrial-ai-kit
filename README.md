@@ -10,7 +10,7 @@ Check product photos for defects, on your own computer. The kit learns a product
 
 Code makes every pass/fail decision, so an inspection uses **zero AI tokens** and needs no API key.
 
-![Three circuit boards that failed: bent pins, a missing sensor cover and a solder bridge. Each row shows a good board, the checked board with a red box, and a zoom.](docs/example.jpg)
+![Three circuit boards that failed: bent pins, a missing sensor cover and a solder bridge. Each row shows a good board, the checked board with a red box, and a zoom.](https://raw.githubusercontent.com/AliHaider5577/industrial-ai-kit/main/docs/example.jpg)
 
 *Real output. Left to right: a good part, the checked part, a zoom. Photos: [VisA](https://github.com/amazon-science/spot-diff), CC BY 4.0, resized and marked.*
 
@@ -25,7 +25,7 @@ Measured on VisA, a public set of 12 products, with default settings. Eight of t
 | Good parts stopped by mistake | 5.7% (the setting asks for 5%) |
 | AI tokens used | 0 |
 
-It is strong on some products (99% of defects found on pipe fryum, 98% on one circuit board) and weak on others (38% on macaroni2, several small pieces in one photo). **Test it on your own parts before you trust it.** All numbers, also the bad ones: [docs/RESULTS.md](docs/RESULTS.md).
+It is strong on some products (99% of defects found on pipe fryum, 98% on one circuit board) and weak on others (38% on macaroni2, several small pieces in one photo). **Test it on your own parts before you trust it.** All numbers, also the bad ones: [docs/RESULTS.md](https://github.com/AliHaider5577/industrial-ai-kit/blob/main/docs/RESULTS.md).
 
 > Status: early version (0.5).
 
@@ -34,10 +34,8 @@ It is strong on some products (99% of defects found on pipe fryum, 98% on one ci
 Needs Python 3.10 or newer.
 
 ```bash
-git clone https://github.com/AliHaider5577/industrial-ai-kit.git
-cd industrial-ai-kit
-python3 -m venv .venv && source .venv/bin/activate
-pip install -e .
+python3 -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
+pip install industrial-ai-kit
 ```
 
 The first setup downloads a vision model once (about 275 MB, or 47 MB with `--fast`).
@@ -84,7 +82,7 @@ Then restart the assistant and ask in plain words, for example "check the photos
 | `industrial-explain` | Describes a defect and finds the likely cause in **your** manuals | One small picture per part (1164 x 384), plus up to two passages |
 | `industrial-report` | Writes a batch report | Totals and patterns only |
 
-The AI cannot change a verdict. Causes come from your manuals and are suggestions for a person to confirm. PDF manuals need `pip install -e ".[pdf]"`.
+The AI cannot change a verdict. Causes come from your manuals and are suggestions for a person to confirm. PDF manuals need `pip install "industrial-ai-kit[pdf]"`.
 
 To inspect and explain in one step, so the assistant needs fewer calls and fewer tokens:
 
@@ -96,7 +94,7 @@ The same steps work without AI: `industrial-kit evidence`, `manual` and `summary
 
 ## Use it with an API key
 
-No AI assistant needed. Copy `.env.example` to `.env`, fill in one key, then:
+No AI assistant needed. Make a file named `.env` in the folder you work in and put one key in it, for example `GEMINI_API_KEY=your-key` ([all names](https://github.com/AliHaider5577/industrial-ai-kit/blob/main/.env.example)). Never share that file. Then:
 
 ```bash
 industrial-kit explain bracket inspection-today --provider gemini --manuals docs/
@@ -141,6 +139,9 @@ The method is [PatchCore](https://arxiv.org/abs/2106.08265) (Roth et al., CVPR 2
 ## Develop
 
 ```bash
+git clone https://github.com/AliHaider5577/industrial-ai-kit.git
+cd industrial-ai-kit
+python3 -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
 ruff check . && pytest
 ```
