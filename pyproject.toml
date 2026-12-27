@@ -1,14 +1,23 @@
 [project]
 name = "industrial-ai-kit"
-version = "0.5.0"
+dynamic = ["version"]
 description = "Visual quality inspection for people and AI assistants. Code decides pass or fail; AI is optional. By KitProof."
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
 authors = [{name = "Ali Haider"}]
+keywords = ["anomaly-detection", "visual-inspection", "quality-control", "patchcore", "agent-skills", "llm"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Manufacturing",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Image Recognition",
+]
 dependencies = ["torch>=2.2", "torchvision>=0.17", "numpy", "pillow"]
 
 [project.urls]
+"Full write-up" = "https://learnaiwithali.com/projects/industrial-ai-kit/"
 Homepage = "https://github.com/AliHaider5577/industrial-ai-kit"
 Results = "https://github.com/AliHaider5577/industrial-ai-kit/blob/main/docs/RESULTS.md"
 
@@ -22,6 +31,9 @@ dev = ["pytest", "ruff"]
 [build-system]
 requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
+
+[tool.setuptools.dynamic]
+version = {attr = "industrial_kit.__version__"}
 
 [tool.setuptools.package-data]
 industrial_kit = ["skills/*/SKILL.md"]
