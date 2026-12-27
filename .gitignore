@@ -1,0 +1,14 @@
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.industrial-kit/
+inspection-*/
+data/
+.env
+.DS_Store
+build/
+dist/
+.claude/
+.agents/

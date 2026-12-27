@@ -1,0 +1,150 @@
+{
+  "kit_version": "0.4.0",
+  "backbone": "wide_resnet50_2",
+  "products": {
+    "candle": {
+      "photos_learned": 300,
+      "good_tested": 100,
+      "defects_tested": 100,
+      "auroc": 0.9558,
+      "defects_found_percent": 7.0,
+      "found_or_borderline_percent": 14.0,
+      "false_alarms_percent": 0.0,
+      "suspect_training_photos": 7,
+      "setup_seconds": 79.2,
+      "seconds_per_photo": 0.057
+    },
+    "capsules": {
+      "photos_learned": 300,
+      "good_tested": 60,
+      "defects_tested": 100,
+      "auroc": 0.7302,
+      "defects_found_percent": 31.0,
+      "found_or_borderline_percent": 44.0,
+      "false_alarms_percent": 1.7,
+      "suspect_training_photos": 0,
+      "setup_seconds": 74.7,
+      "seconds_per_photo": 0.058
+    },
+    "cashew": {
+      "photos_learned": 300,
+      "good_tested": 50,
+      "defects_tested": 100,
+      "auroc": 0.975,
+      "defects_found_percent": 16.0,
+      "found_or_borderline_percent": 23.0,
+      "false_alarms_percent": 0.0,
+      "suspect_training_photos": 4,
+      "setup_seconds": 76.1,
+      "seconds_per_photo": 0.057
+    },
+    "chewinggum": {
+      "photos_learned": 300,
+      "good_tested": 50,
+      "defects_tested": 100,
+      "auroc": 0.9912,
+      "defects_found_percent": 95.0,
+      "found_or_borderline_percent": 95.0,
+      "false_alarms_percent": 0.0,
+      "suspect_training_photos": 1,
+      "setup_seconds": 76.0,
+      "seconds_per_photo": 0.055
+    },
+    "fryum": {
+      "photos_learned": 300,
+      "good_tested": 50,
+      "defects_tested": 100,
+      "auroc": 0.9492,
+      "defects_found_percent": 57.0,
+      "found_or_borderline_percent": 64.0,
+      "false_alarms_percent": 0.0,
+      "suspect_training_photos": 3,
+      "setup_seconds": 78.2,
+      "seconds_per_photo": 0.055
+    },
+    "macaroni1": {
+      "photos_learned": 300,
+      "good_tested": 100,
+      "defects_tested": 100,
+      "auroc": 0.8453,
+      "defects_found_percent": 15.0,
+      "found_or_borderline_percent": 22.0,
+      "false_alarms_percent": 2.0,
+      "suspect_training_photos": 0,
+      "setup_seconds": 78.0,
+      "seconds_per_photo": 0.056
+    },
+    "macaroni2": {
+      "photos_learned": 300,
+      "good_tested": 100,
+      "defects_tested": 100,
+      "auroc": 0.6117,
+      "defects_found_percent": 0.0,
+      "found_or_borderline_percent": 1.0,
+      "false_alarms_percent": 0.0,
+      "suspect_training_photos": 0,
+      "setup_seconds": 81.3,
+      "seconds_per_photo": 0.056
+    },
+    "pcb1": {
+      "photos_learned": 300,
+      "good_tested": 100,
+      "defects_tested": 100,
+      "auroc": 0.9165,
+      "defects_found_percent": 43.0,
+      "found_or_borderline_percent": 53.0,
+      "false_alarms_percent": 2.0,
+      "suspect_training_photos": 7,
+      "setup_seconds": 81.7,
+      "seconds_per_photo": 0.056
+    },
+    "pcb2": {
+      "photos_learned": 300,
+      "good_tested": 100,
+      "defects_tested": 100,
+      "auroc": 0.9003,
+      "defects_found_percent": 62.0,
+      "found_or_borderline_percent": 69.0,
+      "false_alarms_percent": 7.0,
+      "suspect_training_photos": 7,
+      "setup_seconds": 79.8,
+      "seconds_per_photo": 0.057
+    },
+    "pcb3": {
+      "photos_learned": 300,
+      "good_tested": 101,
+      "defects_tested": 100,
+      "auroc": 0.9225,
+      "defects_found_percent": 46.0,
+      "found_or_borderline_percent": 63.0,
+      "false_alarms_percent": 1.0,
+      "suspect_training_photos": 2,
+      "setup_seconds": 81.9,
+      "seconds_per_photo": 0.056
+    },
+    "pcb4": {
+      "photos_learned": 300,
+      "good_tested": 101,
+      "defects_tested": 100,
+      "auroc": 0.9857,
+      "defects_found_percent": 70.0,
+      "found_or_borderline_percent": 86.0,
+      "false_alarms_percent": 2.0,
+      "suspect_training_photos": 5,
+      "setup_seconds": 76.8,
+      "seconds_per_photo": 0.056
+    },
+    "pipe_fryum": {
+      "photos_learned": 300,
+      "good_tested": 50,
+      "defects_tested": 100,
+      "auroc": 0.9812,
+      "defects_found_percent": 43.0,
+      "found_or_borderline_percent": 54.0,
+      "false_alarms_percent": 0.0,
+      "suspect_training_photos": 8,
+      "setup_seconds": 77.1,
+      "seconds_per_photo": 0.056
+    }
+  }
+}
