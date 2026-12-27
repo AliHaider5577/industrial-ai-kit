@@ -4,6 +4,8 @@
 
 *The first kit of KitProof: AI toolkits that publish their accuracy and cost.*
 
+**Full write-up:** [learnaiwithali.com/projects/industrial-ai-kit](https://learnaiwithali.com/projects/industrial-ai-kit/)
+
 Check product photos for defects, on your own computer. The kit learns a product from photos of **good** parts only, then marks new photos as pass or fail and shows where the problem is.
 
 Code makes every pass/fail decision, so an inspection uses **zero AI tokens** and needs no API key.
