@@ -1,5 +1,7 @@
 # Industrial AI Kit
 
+[![tests](https://github.com/AliHaider5577/industrial-ai-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/AliHaider5577/industrial-ai-kit/actions/workflows/ci.yml)
+
 *The first kit of KitProof: AI toolkits that publish their accuracy and cost.*
 
 Check product photos for defects, on your own computer. The kit learns a product from photos of **good** parts only, then marks new photos as pass or fail and shows where the problem is.
@@ -30,6 +32,8 @@ It is strong on some products (99% of defects found on pipe fryum, 98% on one ci
 Needs Python 3.10 or newer.
 
 ```bash
+git clone https://github.com/AliHaider5577/industrial-ai-kit.git
+cd industrial-ai-kit
 python3 -m venv .venv && source .venv/bin/activate
 pip install -e .
 ```
@@ -80,7 +84,7 @@ Then restart the assistant and ask in plain words, for example "check the photos
 
 The AI cannot change a verdict. Causes come from your manuals and are suggestions for a person to confirm. PDF manuals need `pip install -e ".[pdf]"`.
 
-To inspect and explain in one step, which costs an assistant far fewer tokens:
+To inspect and explain in one step, so the assistant needs fewer calls and fewer tokens:
 
 ```bash
 industrial-kit inspect bracket photos/today --explain 1 --manuals docs/ --json
@@ -105,6 +109,7 @@ It shows the highest possible cost and asks before it sends anything.
 | `claude` | `ANTHROPIC_API_KEY` | `claude-haiku-5-5` |
 | `local` | none | choose with `--model` (Ollama or another OpenAI-compatible server) |
 
+- Only Gemini has been tested live so far. The other three were tested against a stand-in server: please [report](https://github.com/AliHaider5577/industrial-ai-kit/issues) what you find.
 - `--estimate` shows the cost and sends nothing. `--max-tokens` is a hard limit for the run (default 20,000).
 - `--parts` sets how many of the worst photos to explain (default 3). Photos that passed are never sent.
 - The same question is never paid for twice: answers are kept in a local cache.
@@ -137,6 +142,10 @@ The method is [PatchCore](https://arxiv.org/abs/2106.08265) (Roth et al., CVPR 2
 pip install -e ".[dev]"
 ruff check . && pytest
 ```
+
+## Author
+
+Built by [Ali Haider](https://learnaiwithali.com), with AI assistance.
 
 ## Licence
 

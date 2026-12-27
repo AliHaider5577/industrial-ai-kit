@@ -4,9 +4,13 @@ version = "0.5.0"
 description = "Visual quality inspection for people and AI assistants. Code decides pass or fail; AI is optional. By KitProof."
 readme = "README.md"
 requires-python = ">=3.10"
-license = {text = "MIT"}
+license = "MIT"
 authors = [{name = "Ali Haider"}]
 dependencies = ["torch>=2.2", "torchvision>=0.17", "numpy", "pillow"]
+
+[project.urls]
+Homepage = "https://github.com/AliHaider5577/industrial-ai-kit"
+Results = "https://github.com/AliHaider5577/industrial-ai-kit/blob/main/docs/RESULTS.md"
 
 [project.scripts]
 industrial-kit = "industrial_kit.cli:main"
@@ -16,7 +20,7 @@ pdf = ["pypdf"]
 dev = ["pytest", "ruff"]
 
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools.package-data]
