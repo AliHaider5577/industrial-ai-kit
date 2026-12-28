@@ -2,7 +2,7 @@
 
 [![tests](https://github.com/AliHaider5577/industrial-ai-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/AliHaider5577/industrial-ai-kit/actions/workflows/ci.yml)
 
-*The first kit of KitProof: AI toolkits that publish their accuracy and cost.*
+*The first kit of [AI Kits by Ali](https://learnaiwithali.com/ai-kits/): AI toolkits that publish their accuracy and cost.*
 
 **Full write-up:** [learnaiwithali.com/projects/industrial-ai-kit](https://learnaiwithali.com/projects/industrial-ai-kit/)
 
